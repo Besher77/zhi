@@ -1,0 +1,13 @@
+# https://supabase.com/docs/guides/cli/config
+
+[api]
+enabled = true
+
+[functions]
+
+# Moyasar sends server-to-server POST; must not require Supabase JWT
+[functions.moyasar-webhook]
+verify_jwt = false
+
+[functions.admin-user-create]
+verify_jwt = true
